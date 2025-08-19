@@ -1,0 +1,161 @@
+/* Estilos generales del cuerpo */
+body {
+  font-family: "Inter", sans-serif; /* Usamos Inter como fuente principal */
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px; /* Añadimos padding para mejor visualización en móviles */
+  box-sizing: border-box; /* Incluimos padding en el tamaño total */
+}
+
+/* Estilos de la tarjeta */
+.card {
+  width: 100%; /* Ocupa el 100% del ancho disponible en pantallas pequeñas */
+  max-width: 350px; /* Ancho máximo para pantallas más grandes */
+  background-color: #fff;
+  border-radius: 12px; /* Bordes redondeados */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(
+    -5px
+  ); /* Pequeño efecto de elevación al pasar el ratón */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Contenedor de la imagen para posicionar el botón de like */
+.card-image-container {
+  position: relative; /* Establece el contexto de posicionamiento para los elementos absolutos */
+  width: 100%;
+  height: 200px;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  overflow: hidden; /* Asegura que cualquier contenido que se salga del contenedor se oculte */
+}
+
+/* Estilos de la imagen de la tarjeta */
+.card-image {
+  width: 100%;
+  height: 100%; /* Ocupa el 100% del contenedor */
+  object-fit: cover; /* Asegura que la imagen cubra el área sin distorsionarse */
+  display: block;
+}
+
+/* Contenido de la tarjeta */
+.card-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Permite que el contenido crezca y ocupe espacio disponible */
+}
+
+.card-title {
+  margin: 0 0 10px 0;
+  font-size: 1.6rem; /* Ajuste para un mejor tamaño de fuente */
+  color: #333;
+  text-align: center; /* Centramos el título */
+}
+
+/* Contenedor de la descripción */
+.description-container {
+  overflow: hidden;
+  max-height: 70px; /* Altura inicial de la descripción colapsada */
+  position: relative;
+  transition: max-height 0.5s ease-out; /* Transición suave al expandir/colapsar */
+  margin-bottom: 10px; /* Espacio debajo de la descripción */
+}
+
+.description-container.expanded {
+  max-height: 500px; /* Altura máxima al expandir (suficientemente grande para la mayoría de textos) */
+}
+
+.card-description {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+/* Botón "Ver más/Ver menos" */
+.toggle-description-btn {
+  background: none;
+  border: none;
+  color: #007bff; /* Color azul para el enlace */
+  cursor: pointer;
+  padding: 5px 0;
+  font-weight: bold;
+  position: absolute; /* Para superponerlo al texto */
+  bottom: 0;
+  right: 0;
+  /* Gradiente para difuminar el texto debajo del botón */
+  background: linear-gradient(to right, transparent 0%, #fff 50%);
+  padding-left: 30px; /* Empuje el texto a la izquierda del botón */
+  border-radius: 5px;
+  transition: color 0.2s ease;
+}
+
+.toggle-description-btn:hover {
+  color: #0056b3; /* Color más oscuro al pasar el ratón */
+}
+
+/* Botón "Me gusta" */
+.like-btn {
+  position: absolute; /* Posicionamiento absoluto dentro de .card-image-container */
+  top: 10px; /* Distancia desde la parte superior */
+  right: 10px; /* Distancia desde la derecha */
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px; /* Espaciado interno */
+  font-size: 1.8rem; /* Tamaño del icono */
+  color: #ccc; /* Color gris por defecto */
+  z-index: 10; /* Asegura que esté por encima de la imagen */
+  transition: color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+}
+
+.like-btn:hover {
+  transform: scale(1.1); /* Efecto de crecimiento al pasar el ratón */
+}
+
+.like-btn.liked {
+  color: #e91e63; /* Color rojo vibrante cuando está "me gusta" */
+  animation: like-pulse 0.4s ease; /* Animación al hacer clic */
+}
+
+/* Animación para el icono de me gusta */
+@keyframes like-pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Media Queries para responsividad */
+@media (max-width: 600px) {
+  .card {
+    margin: 10px; /* Margen en pantallas pequeñas */
+  }
+  .card-title {
+    font-size: 1.4rem;
+  }
+  .card-description {
+    font-size: 0.9rem;
+  }
+  .like-btn {
+    font-size: 1.5rem; /* Ajuste de tamaño para móviles */
+    padding: 6px;
+  }
+}

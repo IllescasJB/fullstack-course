@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Homepage - Jovani Illescas</title>
+    <meta content="A simple HTML-only website with multiple pages, focusing on structure and semantics."
+        name="description" />
+    <meta content="HTML, website structure, semantics, web development" name="keywords" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-800">
+    <header class="border-b">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="w-10 h-10 bg-gray-900 mr-3"></div>
+                <span class="font-bold text-xl">your name</span>
+            </div>
+            <div class="space-x-8">
+                <a class="text-gray-600 hover:text-gray-900 font-medium" href="index.html">Home</a>
+                <a class="text-gray-600 hover:text-gray-900 font-medium" href="projects.html">Projects</a>
+                <a class="text-gray-600 hover:text-gray-900 font-medium" href="articles.html">Articles</a>
+                <a class="text-gray-600 hover:text-gray-900 font-medium" href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+    <main class="container mx-auto px-6 py-16">
+        <section class="text-center mb-16">
+            <h1 class="text-6xl font-bold mb-2">Frontend Developer</h1>
+            <p class="text-gray-500">html only with proper layout, no styling</p>
+        </section>
+        <section class="grid md:grid-cols-3 gap-12 mb-16">
+            <div class="border p-6 rounded-lg">
+                <h2 class="text-2xl font-bold mb-4">Projects</h2>
+                <ul class="space-y-2">
+                    <li class="border-b py-2"><a class="hover:underline" href="#">HTML Only Portfolio</a></li>
+                    <li class="border-b py-2"><a class="hover:underline" href="#">Calculator</a></li>
+                    <li class="border-b py-2"><a class="hover:underline" href="#">Quiz App</a></li>
+                    <li class="border-b py-2"><a class="hover:underline" href="#">Countdown Timer</a></li>
+                    <li class="py-2"><a class="hover:underline" href="#">Product Upcoming Page</a></li>
+                </ul>
+            </div>
+            <div class="border p-6 rounded-lg">
+                <h2 class="text-2xl font-bold mb-4">Work Experience</h2>
+                <div class="mb-6">
+                    <h3 class="font-semibold">roadmap.sh</h3>
+                    <p class="text-gray-600 mb-2">Solved all the frontend projects</p>
+                    <a class="text-blue-600 hover:underline" href="#">Visit my Profile</a>
+                </div>
+                <div>
+                    <h3 class="font-semibold">OpenSource Work</h3>
+                    <p class="text-gray-600 mb-2">Contributed to 50 opensource projects. Made my own projects with 200
+                        GitHub Stars.</p>
+                    <a class="text-blue-600 hover:underline" href="#">Visit my Github Profile</a>
+                </div>
+            </div>
+            <div class="border p-6 rounded-lg">
+                <h2 class="text-2xl font-bold mb-4">Education</h2>
+                <p class="text-gray-600 mb-4">Graduated with 3.76 out of 4 CGPA. Won Acme Hackathon. Organized 30
+                    sessions.</p>
+                <h3 class="font-semibold mb-2">Courses I took:</h3>
+                <ul class="list-disc list-inside text-gray-600 space-y-1">
+                    <li>Object Oriented Programming</li>
+                    <li>Data Structures and Algorithms</li>
+                    <li>Web Engineering</li>
+                    <li>Artificial Intelligence</li>
+                    <li>Human Computer Interaction</li>
+                    <li>Computer Graphics</li>
+                    <li>Database Management Systems</li>
+                    <li>Distributed Database Systems</li>
+                    <li>Discreet Mathematics</li>
+                </ul>
+            </div>
+        </section>
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-8">Reviews from my Teachers</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="border p-6 rounded-2xl shadow-lg">
+                    <p class="text-gray-600 italic mb-4">"John doe was a brilliant student; always stood out with his
+                        assignments."</p>
+                    <p class="font-semibold">Jane Doe</p>
+                    <p class="text-sm text-gray-500">Assistant Professor</p>
+                </div>
+                <div class="border p-6 rounded-2xl shadow-lg">
+                    <p class="text-gray-600 italic mb-4">"John doe was a brilliant student; always stood out with his
+                        assignments."</p>
+                    <p class="font-semibold">Jane Doe</p>
+                    <p class="text-sm text-gray-500">Assistant Professor</p>
+                </div>
+                <div class="border p-6 rounded-2xl shadow-lg">
+                    <p class="text-gray-600 italic mb-4">"John doe was a brilliant student; always stood out with his
+                        assignments."</p>
+                    <p class="font-semibold">Jane Doe</p>
+                    <p class="text-sm text-gray-500">Assistant Professor</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="border-t">
+        <div class="container mx-auto px-6 py-6 text-center text-gray-500">
+            <p>© all rights reserved 2025</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

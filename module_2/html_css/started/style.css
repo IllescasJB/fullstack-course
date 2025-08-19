@@ -1,0 +1,23 @@
+.header-styles {
+  background-color: #c9c5d8;
+}
+
+main {
+  background-color: #f0f0f5;
+}
+
+aside {
+  background-color: #d5d2e0;
+}
+
+footer {
+  background-color: #c9c5d8;
+}
+
+button {
+  color: red;
+}
+
+.button-test {
+  color: blue;
+}

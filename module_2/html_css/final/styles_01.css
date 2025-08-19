@@ -1,0 +1,56 @@
+body {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "header header header"
+    "nav content aside"
+    "footer footer footer";
+  min-height: 100vh;
+  margin: 0;
+  padding: 10px; /* Optional: adds some space around the entire layout */
+  gap: 10px; /* Optional: adds space between grid items */
+  font-family: sans-serif;
+  text-align: center;
+}
+
+header {
+  grid-area: header;
+  background-color: #c9c5d8;
+  padding: 20px;
+}
+
+nav {
+  grid-area: nav;
+  background-color: #c9c5d8;
+  padding: 10px;
+}
+
+main {
+  grid-area: content;
+  background-color: #f0f0f5;
+  padding: 20px;
+}
+
+aside {
+  grid-area: aside;
+  background-color: #c9c5d8;
+  padding: 10px;
+}
+
+footer {
+  grid-area: footer;
+  background-color: #c9c5d8;
+  padding: 20px;
+}
+
+/* Optional styling for the content within the nav */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  margin-bottom: 10px;
+}
